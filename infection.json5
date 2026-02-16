@@ -1,0 +1,66 @@
+{
+    "source": {
+        "directories": [
+            "src"
+        ],
+        "excludes": [
+            "vendor",
+            "tests"
+        ]
+    },
+    "testFramework": "phpunit",
+    "bootstrap": "./vendor/autoload.php",
+    "phpUnit": {
+        "configDir": "."
+    },
+    "mutators": {
+
+    "App\\Mutator\\RealpathToBasenameMutator": true,
+    "App\\Mutator\\RealpathToDirnameMutator": true,
+    "App\\Mutator\\RealpathToPathinfoMutator": true,
+    "App\\Mutator\\StrposToStriposMutator": true,
+    "App\\Mutator\\StrposToStrContainsMutator": true,
+    "App\\Mutator\\StrposToStrStartsWithMutator": true,
+    "App\\Mutator\\StrposToStrEndsWithMutator": true,
+    "App\\Mutator\\StrposToStrrposMutator": true,
+    "App\\Mutator\\StrposToStrstrMutator": true,
+    "App\\Mutator\\StrposToStrpbrkMutator": true,
+    "App\\Mutator\\ReplaceSecondArgWithDriveMutator": true,
+    "App\\Mutator\\ReturnConstantZeroMutator": true,
+    "App\\Mutator\\ReturnConstantTrueMutator": true,
+    "App\\Mutator\\PathPayloadOperatorFuncCallMutator":true,
+    "App\\Mutator\\PathPayloadOperatorIncludeMutator":true,
+    "App\\Mutator\\Security\\ExAbsolutePathCheckingMutator":true,
+    "App\\Mutator\\Security\\ExFindPathCheckingMutator":true,
+    "App\\Mutator\\Security\\ExPermissionCheckingMutator":true,
+    "App\\Mutator\\Security\\ExReFileCheckingMutator":true,
+    "App\\Mutator\\Security\\PathVariablePayloadMutator":true,
+    
+    "App\\Mutator\\RandomBytesToOpenSslRandomPseudoBytes": false,
+    "App\\Mutator\\RandomBytesToRandomInt":false,
+    "App\\Mutator\\RandomBytesToRandMutator":false,
+    "App\\Mutator\\Html\\InputToLabelHtmlTagMutator":false,
+    "App\\Mutator\\Html\\InputToSelectHtmlTagMutator":false,
+    "App\\Mutator\\Html\\InputToButtonHtmlTagMutator":false,
+    "App\\Mutator\\Html\\InputToTextareaHtmlTagMutator":false,
+    "App\\Mutator\\Html\\InputToFieldsetHtmlTagMutator":false,
+    "App\\Mutator\\Html\\InputHiddenTypeAlternativesMutator":false,
+    "App\\Mutator\\Html\\InputNameAttributeAlternativesMutator":false,
+    "App\\Mutator\\Html\\HtmlValueTokenMutator":false,
+    "App\\Mutator\\Html\\ExHtmlHiddenInputWipeStringMutator":false,
+    "App\\Mutator\\Html\\ExHtmlHiddenInputStripTagMutator":false,
+    "App\\Mutator\\Security\\HashHmacAlgoAlternativesMutator":false,
+    "App\\Mutator\\Security\\Md5ToHashAlgoAlternativesMutator": false,
+    "App\\Mutator\\Security\\HashEqualsToInsecureEqualityMutator":false,
+    "App\\Mutator\\Security\\StrcmpToEqualityAlternativesMutator":false
+    
+    },
+    "timeout": 10,
+    "logs": {
+        "text": "build/logs/infection.log",
+        "html": "build/logs/infection.html",
+        "summary": "build/logs/summary.log",
+        "json": "infection-log.json",
+        "summaryJson": "summary.json"
+    }
+}
